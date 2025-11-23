@@ -1,0 +1,11 @@
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Domain\bin\Debug\net7.0\PrReviewerSystem.Domain.deps.json
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Domain\bin\Debug\net7.0\PrReviewerSystem.Domain.dll
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Domain\bin\Debug\net7.0\PrReviewerSystem.Domain.pdb
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Domain\obj\Debug\net7.0\PrReviewerSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Domain\obj\Debug\net7.0\PrReviewerSystem.Domain.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Domain\obj\Debug\net7.0\PrReviewerSystem.Domain.AssemblyInfo.cs
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Domain\obj\Debug\net7.0\PrReviewerSystem.Domain.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Domain\obj\Debug\net7.0\PrReviewerSystem.Domain.dll
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Domain\obj\Debug\net7.0\refint\PrReviewerSystem.Domain.dll
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Domain\obj\Debug\net7.0\PrReviewerSystem.Domain.pdb
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Domain\obj\Debug\net7.0\ref\PrReviewerSystem.Domain.dll

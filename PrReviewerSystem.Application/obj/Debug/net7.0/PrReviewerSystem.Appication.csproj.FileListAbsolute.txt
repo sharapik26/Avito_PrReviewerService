@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\bin\Debug\net7.0\PrReviewerSystem.Appication.deps.json
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\bin\Debug\net7.0\PrReviewerSystem.Appication.dll
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\bin\Debug\net7.0\PrReviewerSystem.Appication.pdb
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\bin\Debug\net7.0\PrRewieverSystem.Domain.dll
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\bin\Debug\net7.0\PrRewieverSystem.Domain.pdb
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\obj\Debug\net7.0\PrReviewerSystem.Appication.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\obj\Debug\net7.0\PrReviewerSystem.Appication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\obj\Debug\net7.0\PrReviewerSystem.Appication.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\obj\Debug\net7.0\PrReviewerSystem.Appication.AssemblyInfo.cs
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\obj\Debug\net7.0\PrReviewerSystem.Appication.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\obj\Debug\net7.0\PrReviewerSystem.Appication.csproj.CopyComplete
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\obj\Debug\net7.0\PrReviewerSystem.Appication.dll
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\obj\Debug\net7.0\refint\PrReviewerSystem.Appication.dll
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\obj\Debug\net7.0\PrReviewerSystem.Appication.pdb
+C:\Users\User\source\repos\PrReviewerSystem\PrReviewerSystem.Appication\obj\Debug\net7.0\ref\PrReviewerSystem.Appication.dll
